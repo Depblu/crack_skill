@@ -1,0 +1,3 @@
+interface:
+  display_name: "Agy Feature Unlock"
+  short_description: "Re-patch agy to unlock teamwork/boost under third-party models"
